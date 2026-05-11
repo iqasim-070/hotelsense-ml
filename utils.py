@@ -182,8 +182,7 @@ def load_sidebar(active_page: str) -> str:
             "jessemostipak/hotel-booking-demand)"
         )
         st.markdown(
-            "[Energy Holidays Dataset (Kaggle)](https://www.kaggle.com/c/"
-            "power-laws-forecasting-energy-consumption/data)"
+            "[US Public Holidays Reference](https://en.wikipedia.org/wiki/Federal_holidays_in_the_United_States)"
         )
 
     return chosen
