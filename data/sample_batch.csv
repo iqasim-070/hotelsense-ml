@@ -1,0 +1,6 @@
+hotel,arrival_date_month,adults,stays_in_weekend_nights,stays_in_week_nights,adr,lead_time,meal,market_segment,distribution_channel,country,is_holiday
+City Hotel,July,4,2,5,120.0,45,BB,Online TA,TA/TO,GBR,0
+Resort Hotel,December,2,2,5,85.0,90,HB,Direct,Direct,DEU,1
+City Hotel,January,1,0,3,55.0,10,BB,Corporate,Corporate,FRA,0
+Resort Hotel,August,3,2,7,200.0,120,FB,Online TA,TA/TO,USA,1
+City Hotel,March,2,1,2,70.0,30,BB,Offline TA/TO,TA/TO,ESP,0

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+
+# Raw data — contains PII (name, email, phone, credit card)
+data/hotel_booking.csv
+data/holidays.csv
+
+# Private credentials — NEVER commit
+dont-share-it-private-token.txt
+*.token
+*.secret
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
